@@ -1,38 +1,32 @@
-👋 Hi there! I'm Gabriel
+# Olá, eu sou o Gabriel 👋
 
-🎓 Currently pursuing a degree in Systems Analysis and Development (5th semester).
+**Analista de Suporte e Infraestrutura na Omelete, com foco em back-end, automação e integrações com IA.**
 
-💼 Infrastructure and Support Analyst — I design and maintain automated workflows that connect business operations with technology, turning manual processes into scalable, trackable systems across events, contracts and internal tools.
+Formado em Análise e Desenvolvimento de Sistemas, desenvolvo APIs em Java e Node.js e construo automações que transformam processos manuais em fluxos escaláveis e rastreáveis. No dia a dia, também cuido de Google Workspace, DNS, redes e gestão de ativos, o que me dá uma visão real de segurança e operação.
 
-🛠️ Stack:
-Node.js · TypeScript · PostgreSQL · Java · Spring Boot · Docker
-Make.com · OpenAI API · Monday.com · Jira · Google Workspace
+## 🛠️ Stack
 
-🔨 Currently building:
-- 🏦 FinBank — A REST API banking system built with Java 21 + Spring Boot + Spring Security + Docker
-- 🤖 A WhatsApp CRM bot using OpenAI Agents SDK + Evolution API + PostgreSQL
-- 📄 An internal web app for automated PDF document generation (jsPDF + Web Crypto API)
+- **Back-end:** Java 21, Spring Boot, Spring Security, JPA/Hibernate, Node.js, TypeScript, APIs REST, JWT, Swagger/OpenAPI
+- **Dados:** PostgreSQL, MySQL, Supabase
+- **IA e automação:** OpenAI API e Agents SDK, Claude, MCP, Make.com, Monday.com, Jira
+- **Ferramentas:** Docker, Git e GitHub, Maven, GitHub Pages, AWS (fundamentos)
+- **Também:** Python, JavaScript, Google Workspace Admin, Cloudflare (DNS)
 
-🌱 Passionate about AI integrations, back-end development, process automation and building things that actually solve real problems.
+## 🚀 Projetos em destaque
 
-📬 Feel free to reach out!
+- 🏦 **[FinBank](https://github.com/GaLoterio/FinBank)**: API REST de um banco digital com Java 21, Spring Boot, Spring Security (JWT e BCrypt), JPA/Hibernate, Swagger UI e Docker Compose.
+- 📄 **Gerador de Termos de Responsabilidade** (uso interno, em produção): aplicação web com PDF gerado no navegador, validação de CPF/CNPJ, login por perfil, painel administrativo e assinatura eletrônica via Clicksign (Supabase e JavaScript).
+- 🚗 **[Consulta Tabela FIPE](https://github.com/GaLoterio/tabela-fipe)**: aplicação web que consulta preços de veículos pela API FIPE (Python, JavaScript e HTML).
+- 🌦️ **[Previsão do Tempo](https://github.com/GaLoterio/PrevisaoDoTempo)**: app desktop com Tkinter e a API Open-Meteo (Python).
 
-## Contato
-[![Blog](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
-)](https://www.linkedin.com/in/gabriel-loterio-1b4aa32b6/)
+## 🎓 Formação e certificações
 
+- Tecnologia em Análise e Desenvolvimento de Sistemas, Centro Universitário Senac (2024–2026)
+- AWS Academy Cloud Foundations (2025)
+- Oracle Database Foundations e Database Programming with SQL (2024)
 
-## Estudando
+## 📬 Contato
 
-<div style="display : inline_block"><br/>
- <img align="center" alt="Typescript" src="https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=TypeScript&logoColor=white" />
- <img align="center" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
- <img align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black " />
- <img align="center" alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
- <img align="center" alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-loterio-1b4aa32b6/)
 
-
- 
-
-
-</div>
+📍 São Paulo, SP
