@@ -17,7 +17,7 @@ Formado em Análise e Desenvolvimento de Sistemas, desenvolvo APIs em Java e Nod
 - 🏦 **[FinBank](https://github.com/GaLoterio/FinBank)**: API REST de um banco digital com Java 21, Spring Boot, Spring Security (JWT e BCrypt), JPA/Hibernate, Swagger UI e Docker Compose.
 - 📄 **Gerador de Termos de Responsabilidade** (uso interno, em produção): aplicação web com PDF gerado no navegador, validação de CPF/CNPJ, login por perfil, painel administrativo e assinatura eletrônica via Clicksign (Supabase e JavaScript).
 - 🚗 **[Consulta Tabela FIPE](https://github.com/GaLoterio/tabela-fipe)**: aplicação web que consulta preços de veículos pela API FIPE (Python, JavaScript e HTML).
-- 🌦️ **[Previsão do Tempo](https://github.com/GaLoterio/PrevisaoDoTempo](https://github.com/GaLoterio/previsao-do-tempo-python))**: app desktop com Tkinter e a API Open-Meteo (Python).
+- 🌦️ **[Previsão do Tempo]((https://github.com/GaLoterio/previsao-do-tempo-python))**: app desktop com Tkinter e a API Open-Meteo (Python).
 
 ## 🎓 Formação e certificações
 
